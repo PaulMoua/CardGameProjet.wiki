@@ -1,7 +1,7 @@
 La partie **GUI* regroupe l'ensemble des mécanismes qui permettent d’interagir avec le jeu.
 
 * Difficulté : pas de difficulté
-* temps estimé : ~20 heures
+* temps estimé : ~30 heures
 
 ## Tâches à faire : 
 
