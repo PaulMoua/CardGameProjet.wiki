@@ -1,10 +1,16 @@
-Welcome to the CardGameProjet wiki!
 
-Ceci est le WikiDev du jeu de carte de VN project.
+Ceci est le WikiDev du jeu de carte de VN project. Cette page vous permet de voir l'état d'avancement du projet.
 
-Étape en Cours  : planification des tâches
 
-Lot
+# Étape en Cours  : planification des tâches
+
+## Avancement  "Moteur de Jeu" : 0% (0/30?)
+## Avancement  "GUI" : 0% (0/30?)
+## Avancement  "Carte" : 0% (0/30?)
+
+## Avancement Lot "GUI Final" : 0% (0/30?)
+## Avancement Lot "Moteur de Jeu" : 0% (0/30?)
+## Avancement Lot "Moteur de Jeu" : 0% (0/30?)
 
 
 
