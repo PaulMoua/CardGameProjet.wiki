@@ -2,9 +2,9 @@ L'objectif du premier prototype est de fournir un jeu de carte fonctionnel pouva
 
 Le développement du prototype a été découpé en plusieurs lots : 
 
-1. Moteur de jeu
-1. Graphismes et interfaces utilisateurs fonctionnelles
-1. Implémentation des cartes
+1. [[Moteur de jeu]]
+1. [[GUI]]
+1. [[Cartes]]
 
 D'autres lots ont été identifié, ils seront travaillés lors du second prototype : 
 
