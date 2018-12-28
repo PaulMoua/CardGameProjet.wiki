@@ -1,7 +1,7 @@
 La partie **Moteur de jeu** regroupe l'ensemble des mécanismes qui permettent de jouer au jeu comme la boucle de jeu, les conditions de victoires, la représentation des cartes et du plateau, etc...
 
 * Difficulté : difficile
-* temps estimé : ~20 heures
+* temps estimé : ~30 heures
 
 ## Tâches à faire : 
 
