@@ -13,5 +13,5 @@ Voir la [[Planification]]
 ## Avancement [[Intégration]] : 0% (0/30?)
 ## Heures totales : 0
 
-# Évaluation de l'avancement : EXCELLLENT
+# Évaluation de l'avancement : EXCELLENT
 
