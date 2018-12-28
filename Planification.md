@@ -8,6 +8,6 @@ Le développement du prototype a été découpé en plusieurs lots :
 
 D'autres lots ont été identifié, ils seront travaillés lors du second prototype : 
 
-1. Graphismes et interface utilisateurs final
-1. Correction des bugs
-1. Implémentation dans le jeu VNProject
+1. [[GUI Final]]
+1. [[Test]]
+1. [[Intégration]] 
