@@ -2,4 +2,7 @@
 
 * Création du WikiDev et début de planification.
 * A faire pour la prochaine fois : 
-1. commencer le [[moteur de jeu]]
+* * commencer le [[moteur de jeu]]
+
+
+***
