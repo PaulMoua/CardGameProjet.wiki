@@ -1,7 +1,7 @@
 La partie **Cartes** regroupe l'ensemble des mécanismes que déclenchent les cartes.
 
 * Difficulté : inconnu
-* temps estimé : ~20 heures
+* temps estimé : ~30 heures
 
 ## Tâches à faire : 
 
