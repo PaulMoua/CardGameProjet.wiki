@@ -5,7 +5,7 @@ La partie **Moteur de jeu** regroupe l'ensemble des mécanismes qui permettent d
 
 ## Tâches à faire : 
 
-1. Identifier les différents éléments du jeu et les représenter informatiquement.
+1. Identifier les différents [[entités]] du jeu et les représenter informatiquement.
 1. Choisir et bâtir une architecture de jeu
 
 ## Faits : 
