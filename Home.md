@@ -4,7 +4,7 @@ Voir la [[Planification]]
 
 # Étape en Cours  : planification des tâches
 
-## Avancement  [[Moteur de jeu]] : 0% (0/30?)
+## Avancement  [[Moteur de jeu]] : 10% (3/30?)
 ## Avancement  [[GUI]] : 0% (0/30?)
 ## Avancement  [[Cartes]] : 0% (0/30?)
 
