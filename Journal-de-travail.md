@@ -4,5 +4,8 @@
 * A faire pour la prochaine fois : 
 * * **Commencer le [[moteur de jeu]]**
 
+## 6/1/2019 : 
 
+* Création et implémentation des [[stateMachine|Boucle de Jeu]]
+* Début de schémas des [[entités]]
 ***
