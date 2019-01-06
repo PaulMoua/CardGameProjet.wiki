@@ -6,6 +6,7 @@
 
 ## 6/1/2019 : 
 
+* 3 heures.
 * Création et implémentation des [[stateMachine|Boucle de Jeu]]
 * Début de schémas des [[entités]]
 * A faire pour la prochaine fois : 
