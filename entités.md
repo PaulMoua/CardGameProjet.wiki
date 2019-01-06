@@ -1,8 +1,8 @@
-Liste des entités
+Liste des entités :
 
-Player
-Card
-Grid
-HexaCell
-GameStateMachine
-Token
+* Player
+* Card
+* Grid
+* HexaCell
+* GameStateMachine
+* Token
