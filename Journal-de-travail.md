@@ -13,3 +13,8 @@
 * * **Finir et implémenter les [[entités]]**
 
 ***
+## 3/2/2019 : 
+
+* Création des entités
+* Création de l'Ordonnanceur de phase de Jeu
+* Création de la matrice représentant le plateau
