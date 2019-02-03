@@ -1,5 +1,5 @@
 
-Ceci est le **Wiki de l'amour **du jeu de carte de VN project. Cette page vous permet de voir l'état d'avancement du projet.
+Ceci est le ** Wiki de l'amour **du jeu de carte de VN project. Cette page vous permet de voir l'état d'avancement du projet.
 Voir la [[Planification]]
 
 # Étape en Cours  : Création des mécanismes de jeu
