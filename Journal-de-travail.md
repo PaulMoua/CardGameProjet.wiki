@@ -1,8 +1,9 @@
-24/2/2019 (10h) :
+## 24/2/2019 (10h) :
 
 * Création des premiers assets 3D.
 * Mise en place du mécanismes de placement des cartes.
 * Mise en place de la vue principale.
+* Création des entrées [[Grid]], [[Hexa]], [[Card]], [[PanelPlayer]], [[MouseRaycaster]],[[CardPlacementResolver]].
 
 ## 3/2/2019 : 
 
