@@ -11,3 +11,7 @@ La partie **Moteur de jeu** regroupe l'ensemble des mécanismes qui permettent d
 ## Faits : 
 
 * Définition de la [[boucle de jeu]] et des stateMachine
+
+## Entités :
+
+[[CardPlacementResolver]]
