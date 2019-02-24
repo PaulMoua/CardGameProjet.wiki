@@ -11,7 +11,8 @@ La partie **GUI* regroupe l'ensemble des mécanismes qui permettent d’interagi
 
 ## Liste des entités : 
 
-[[Grid]]
-[[Hexa]]
-[[Card]]
-[[MouseRaycaster]]
+* [[Grid]]
+* [[Hexa]]
+* [[Card]]
+* [[PanelPlayer]]
+* [[MouseRaycaster]]
