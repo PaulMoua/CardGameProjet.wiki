@@ -5,7 +5,7 @@ Voir la [[Planification]]
 # Étape en Cours  : Création des mécanismes de jeu
 
 ## Avancement  [[Moteur de jeu]] : 20% (10/30?)
-## Avancement  [[GUI]] : 0% (0/30?)
+## Avancement  [[GUI]] : 20% (10/30?)
 ## Avancement  [[Cartes]] : 0% (0/30?)
 
 ## Avancement  [[GUI Final]] : 0% (0/30?)
@@ -13,5 +13,5 @@ Voir la [[Planification]]
 ## Avancement [[Intégration]] : 0% (0/30?)
 ## Heures totales : 0
 
-# Évaluation de l'avancement : Moyen
+# Évaluation de l'avancement : Correct
 
