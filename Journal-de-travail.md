@@ -1,8 +1,15 @@
-## 28/12/2018 : 
+24/2/2019 (10h) :
 
-* Création du WikiDev et début de planification.
-* A faire pour la prochaine fois : 
-* * **Commencer le [[moteur de jeu]]**
+* Création des premiers assets 3D.
+* Mise en place du mécanismes de placement des cartes.
+* Mise en place de la vue principale.
+
+## 3/2/2019 : 
+
+* Création des entités
+* Création de l'Ordonnanceur de phase de Jeu
+* Création de la matrice représentant le plateau
+
 
 ## 6/1/2019 : 
 
@@ -12,9 +19,11 @@
 * A faire pour la prochaine fois : 
 * * **Finir et implémenter les [[entités]]**
 
-***
-## 3/2/2019 : 
+## 28/12/2018 : 
 
-* Création des entités
-* Création de l'Ordonnanceur de phase de Jeu
-* Création de la matrice représentant le plateau
+* Création du WikiDev et début de planification.
+* A faire pour la prochaine fois : 
+* * **Commencer le [[moteur de jeu]]**
+
+
+
