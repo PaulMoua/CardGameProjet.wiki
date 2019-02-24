@@ -1,0 +1,1 @@
+Le MouseRaycaster permet de cliquer sur un hexa. Il possède une référence vers un object [[CardPlacementResolver]].
