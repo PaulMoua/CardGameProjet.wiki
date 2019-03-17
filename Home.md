@@ -11,7 +11,7 @@ Voir la [[Planification]]
 ## Avancement  [[GUI Final]] : 0% (0/30?)
 ## Avancement [[Test]] : 0% (0/30?)
 ## Avancement [[Intégration]] : 0% (0/30?)
-## Heures totales : 0
+## Heures totales : 28
 
 # Évaluation de l'avancement : Correct
 
