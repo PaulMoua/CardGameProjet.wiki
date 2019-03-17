@@ -16,3 +16,4 @@ La partie **Moteur de jeu** regroupe l'ensemble des mécanismes qui permettent d
 
 * [[CardPlacementResolver]]
 * [[GameStateMachine]]
+* [[CardMaker]]
