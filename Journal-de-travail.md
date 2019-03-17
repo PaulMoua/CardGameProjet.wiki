@@ -1,3 +1,16 @@
+## 17/3/2019 (8h) : 
+
+* Ajout d'un effet visuel lors de la sélection des cartes [[Outline]]
+* Ajout d'un mode deux joueurs temporaire impliquant des modifications dans le [[CardPlacementResolver]]
+* Premières expérimentations avec la [[GameStateMachine]]
+* Création du [[CardMaker]] permettant de créer des cartes à partir d'un fichier tsv
+* Ajout de portrait de joueur
+* L'entité [[Card]] possède maintenant les méthodes permettant de mettre à jour son visuel par rapport à un [[VNCard]]
+
+A faire : 
+
+La grille logique et le déplacement du jeton.
+
 ## 24/2/2019 (10h) :
 
 * Création des premiers assets 3D.
