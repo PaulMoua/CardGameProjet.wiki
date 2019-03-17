@@ -16,3 +16,4 @@ La partie **GUI* regroupe l'ensemble des mécanismes qui permettent d’interagi
 * [[Card]]
 * [[PanelPlayer]]
 * [[MouseRaycaster]]
+* [[Outline]]
