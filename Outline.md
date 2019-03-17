@@ -1,0 +1,1 @@
+Ce script permet de gérer la surbrillance lors de la sélection d'une carte.
