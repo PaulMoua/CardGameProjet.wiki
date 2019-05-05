@@ -6,12 +6,12 @@ Voir la [[Planification]]
 
 ## Avancement  [[Moteur de jeu]] : 45% (13/30?)
 ## Avancement  [[GUI]] : 45% (13/30?)
-## Avancement  [[Cartes]] : 8% (2/30?)
+## Avancement  [[Cartes]] : 33% (10/30?)
 
 ## Avancement  [[GUI Final]] : 0% (0/30?)
 ## Avancement [[Test]] : 0% (0/30?)
 ## Avancement [[Intégration]] : 0% (0/30?)
-## Heures totales : 28
+## Heures totales : 36
 
-# Évaluation de l'avancement : Correct
+# Évaluation de l'avancement : Pas terrible
 
