@@ -1,3 +1,10 @@
+## 5/5/2019 (8h) : 
+* Création du [[GameGridEngine]] qui permet de gérer les traitements logiques sur les [[VNCard]].
+* Le [[GameGridEngine]] gère la création du [[Token]] au début du round et le déplacement du [[Token]]
+* L'entité [[VNCard]] a été enrichi afin de pouvoir supporter les traitements logiques nécessaires pour les mécanismes de jeu.
+* Les entités [[Card]], [[Hexa]] [[VNCard]] s'intègrent mieux les uns dans les autres.
+
+
 ## 17/3/2019 (8h) : 
 
 * Ajout d'un effet visuel lors de la sélection des cartes [[Outline]]
