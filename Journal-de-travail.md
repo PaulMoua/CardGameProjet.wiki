@@ -4,6 +4,9 @@
 * L'entité [[VNCard]] a été enrichi afin de pouvoir supporter les traitements logiques nécessaires pour les mécanismes de jeu.
 * Les entités [[Card]], [[Hexa]] [[VNCard]] s'intègrent mieux les uns dans les autres.
 
+A faire : 
+
+Les effets de cartes, boucle de jeu, meilleur graphique.
 
 ## 17/3/2019 (8h) : 
 
